@@ -1,0 +1,11 @@
+{
+  "name": "u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes one line to /output/entry.txt: a single sentence built to make a complete stranger smile, 280 chars max.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
