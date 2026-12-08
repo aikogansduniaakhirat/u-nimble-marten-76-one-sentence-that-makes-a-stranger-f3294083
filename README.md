@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083/aikogansduniaakhirat/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083/rank.svg)](https://make.fun/bounty/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083)
 [![reward](https://make.fun/badge/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083/aikogansduniaakhirat/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083/reward.svg)](https://make.fun/bounty/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083?utm_source=github&utm_medium=readme&utm_campaign=u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083)
 
-Writes one line to /output/entry.txt: a single sentence built to make a complete stranger smile, 280 chars max.
+Writes a 119-character sentence to /output/entry.txt: a stranger's dog sits on a shoe, and its owner offers a whispered introduction disguised as a business card.
 
 ## Run it
 
